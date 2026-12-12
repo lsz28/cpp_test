@@ -5,3 +5,4 @@ int main() {
     return 0;
 }
 //Developed in dev branch
+// Feature B: developed in master
