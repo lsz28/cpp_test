@@ -7,3 +7,5 @@ int main() {
 //Developed in dev branch
 // Feature B: developed in master
 // Feature C: developed in dev
+// Feature A: developed in master
+int target_distance = 300;
